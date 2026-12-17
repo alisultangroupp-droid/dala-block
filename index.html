@@ -193,6 +193,8 @@ background:radial-gradient(ellipse at 50% 120%,var(--b3) 0%,transparent 58%),lin
   <button class="big-btn ghost" id="lvBack">Назад</button>
 </div>
 <style>
+#learn,#act,#album{background:url(bg.jpg) center bottom/cover no-repeat!important}
+#learn::before,#act::before,#album::before{background:linear-gradient(180deg,rgba(5,8,30,.45),rgba(5,8,30,.1))}
 #lnGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;width:min(90vw,520px)}
 .ln{border:0;border-radius:26px;aspect-ratio:1.1;cursor:pointer;font:900 clamp(22px,3.4vh,32px) Rubik,sans-serif;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;box-shadow:0 7px 0 rgba(0,0,0,.35),inset 0 -6px 0 rgba(0,0,0,.15);text-shadow:0 3px 0 rgba(0,0,0,.25);transition:transform .1s}
 .ln:active{transform:translateY(5px)}
